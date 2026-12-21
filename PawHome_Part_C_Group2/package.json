@@ -1,0 +1,21 @@
+{
+  "name": "pawhome",
+  "version": "1.0.0",
+  "description": "PawHome - dog adoption web app (Web course project, group 2)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "db:setup": "node database/setup.js",
+    "test": "node tests/api-tests.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.11.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
