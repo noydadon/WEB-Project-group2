@@ -66,7 +66,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         }
         if (request.status === "notCompleted") {
             return request.dog
-                ? `<p class="field-hint">האימוץ לא יצא לפועל והמודעה חזרה להיות זמינה. ${more}</p>`
+                ? `<p class="field-hint">האימוץ לא יצא לפועל והבקשה נסגרה. ${more}</p>`
                 : `<p class="field-hint">האימוץ לא יצא לפועל, והמודעה הוסרה מהאתר מאוחר יותר. ${more}</p>`;
         }
         return "";
